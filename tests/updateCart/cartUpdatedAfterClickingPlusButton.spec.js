@@ -37,6 +37,6 @@ test('Assert cart updated correctly after clicking plus for drinks', async ({
   );
 
   await cartPage.assertTotalCheckoutContainsValue(
-    totalPriceFormatStr(PRICES.espresso + PRICES.cappucino, 2),
+    totalPriceFormatStr((PRICES.espresso + PRICES.cappucino) * 2),
   );
 });

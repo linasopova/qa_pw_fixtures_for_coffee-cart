@@ -9,6 +9,6 @@ test('Check Cappuccino cost is added to Total on menu page', async ({
   await menuPage.clickCappucinoCup();
 
   await menuPage.assertTotalCheckoutContainsValue(
-    totalPriceFormatStr(PRICES.cappucino, 1),
+    totalPriceFormatStr(PRICES.cappucino),
   );
 });
